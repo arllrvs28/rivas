@@ -1,0 +1,138 @@
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html{
+scroll-behavior: smooth;
+}
+body{
+font-family: Arial, sans-serif;
+background-color: #f8f8f8;
+color: #333;
+}
+header{
+background-color: #006633;
+color: white;
+text-align: center;
+padding: 25px;
+border-bottom: 5px solid #FFD700;
+}
+header p{
+margin-top: 8px;
+}
+nav{
+background-color: #00843D;
+display: flex;
+justify-content: center;
+position: sticky;
+top: 0;
+}
+nav a{
+color: white;
+text-decoration: none;
+padding: 15px 20px;
+font-weight: bold;
+transition: 0.3s;
+}
+nav a:hover{
+background-color: #FFD700;
+color: #006633;
+}
+.container{
+display: flex;
+gap: 20px;
+padding: 20px;
+}
+main{
+flex: 3;
+background-color: white;
+padding: 25px;
+border-radius: 10px;
+border-top: 5px solid #006633;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+main h2,
+main h3{
+color: #006633;
+margin-bottom: 15px;
+}
+main p{
+margin-bottom: 15px;
+line-height: 1.6;
+}
+main ul{
+margin-left: 20px;
+}
+main li{
+margin-bottom: 10px;
+}
+aside{
+flex: 1;
+background-color: #fffdf3;
+padding: 20px;
+border-radius: 10px;
+border-top: 5px solid #FFD700;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+aside h2{
+color: #006633;
+margin-bottom: 15px;
+}
+aside h4{
+color: #b8860b;
+margin-top: 15px;
+margin-bottom: 8px;
+}
+aside p{
+line-height: 1.5;
+}
+.section{
+background-color: white;
+margin: 20px;
+padding: 25px;
+border-radius: 10px;
+border-top: 5px solid #006633;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.section h2{
+color: #006633;
+margin-bottom: 15px;
+}
+.section p,
+.section li{
+line-height: 1.6;
+}
+.section ul{
+margin-left: 20px;
+}
+footer{
+background-color: #006633;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 20px;
+border-top: 5px solid #FFD700;
+}
+@media screen and (max-width: 768px){
+.container{
+flex-direction: column;
+}
+nav{
+flex-wrap: wrap;
+}
+}
+@media screen and (max-width: 480px){
+nav{
+flex-direction: column;
+text-align: center;
+}
+header h1{
+font-size: 24px;
+}
+main,
+aside,
+.section{
+padding: 15px;
+}
+}
